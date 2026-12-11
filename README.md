@@ -107,3 +107,9 @@ This repository contains a proof-of-concept implementation of the proposed Attac
 The implementation evaluates multiple classifiers, including Decision Trees, Random Forests, Multilayer Perceptrons, Support Vector Machines, and Gaussian Naive Bayes. It investigates the effects of attack-graph quality, training-data availability, feature selection, and iterative graph refinement on detection accuracy, macro-averaged F1-score, and false-positive rate.
 
 This implementation is intended as an illustrative proof of concept rather than a production-ready detection system. It demonstrates the main lifecycle stages and their interactions while leaving large-scale deployment, real-time graph processing, and richer graph representations for future work.
+
+## Reference
+
+This repository is associated with the following accepted paper:
+
+Andrea Agiollo, Enkeleda Bardhi, Alessandro Palma, Riccardo Lazzeretti, Silvia Bonomi, and Fernando Kuipers. 2018. SoK: Harmonizing Attack Graphs and Intrusion Detection Systems. 1, 1 (December 2018), 35 page *ACM Transactions on Privacy and Security (TOPS)*, 2026. (To appear).
